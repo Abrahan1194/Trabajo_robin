@@ -1,0 +1,5 @@
+ProductoID,Nombre,Precio_Unitario,Categoria_ID
+1,Suplemento Vitamínico,40.00,1
+2,Antiparasitario Oral,55.00,2
+3,Pomada Cicatrizante,65.00,3
+4,Antibiótico Canino,90.00,2

@@ -1,0 +1,9 @@
+DetalleID,Factura_ID,Producto_ID,Cantidad,Precio_Total_Linea
+1,F001,1,1,40
+2,F001,2,1,55
+3,F001,3,1,65
+4,F002,1,4,160
+5,F002,4,3,270
+6,F002,3,2,130
+7,F003,2,4,220
+8,F003,2,2,110
